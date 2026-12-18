@@ -225,6 +225,7 @@ Overall, the project demonstrates the ability to transform a large lending datas
 
 
 ## Borrower Characteristics and Default Risk
+<img width="985" height="616" alt="image" src="https://github.com/user-attachments/assets/af158361-e388-4167-9d36-794b90d5f4ca" />
 
 
 ## Loan Charcteristics and Default Risk
