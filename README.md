@@ -222,6 +222,7 @@ Overall, the project demonstrates the ability to transform a large lending datas
 
 ## Loan Porfolio & Default Risk Overview
 
+<img width="1066" height="648" alt="image" src="https://github.com/user-attachments/assets/149bcab9-a388-4884-808f-371cff8da2a8" />
 
 
 ## Borrower Characteristics and Default Risk
